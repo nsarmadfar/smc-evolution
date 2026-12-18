@@ -2,6 +2,10 @@
 
 Evolution of SMC proteins, the motors that fold chromosomes, across the eukaryotic tree of life.
 
+## How this project was made
+
+I made this project with the help of Claude, an AI assistant from Anthropic. I chose the question. Claude designed the analysis, wrote the code and the tests, and wrote the first version of this README. I read the results and figures, checked whether they made biological sense, and asked for changes when something looked wrong. When this README says "I", it means this shared work, but the code and most of the analysis choices are Claude's.
+
 ## Why SMC proteins
 
 SMC (Structural Maintenance of Chromosomes) proteins form the core of three complexes that shape how chromosomes are folded in 3D:
@@ -12,7 +16,7 @@ SMC (Structural Maintenance of Chromosomes) proteins form the core of three comp
 | Condensin | SMC2 + SMC4 | compacts chromosomes for cell division |
 | SMC5/6 | SMC5 + SMC6 | DNA repair and genome stability |
 
-Bacteria and archaea have a single SMC protein (or a distant relative such as MukB). Eukaryotes have six. Earlier work (for example Cobbe and Heck, 2004, *Mol. Biol. Evol.* 21:332) suggests that these six arose by gene duplications before the last eukaryotic common ancestor. Most of this evidence comes from model organisms such as yeast, animals and plants. I wanted to test it myself with a set of species that covers all major eukaryotic supergroups, including understudied unicellular eukaryotes, and to see whether any lineage has lost or duplicated an SMC family.
+Bacteria and archaea have a single SMC protein (or a distant relative such as MukB). Eukaryotes have six. Earlier work (for example Cobbe and Heck, 2004, *Mol. Biol. Evol.* 21:332) suggests that these six arose by gene duplications before the last eukaryotic common ancestor. Most of this evidence comes from model organisms such as yeast, animals and plants. I wanted to see it tested with a set of species that covers all major eukaryotic supergroups, including understudied unicellular eukaryotes, and to see whether any lineage has lost or duplicated an SMC family.
 
 ## Questions
 
